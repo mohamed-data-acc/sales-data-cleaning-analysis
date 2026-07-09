@@ -1,0 +1,488 @@
+order_id,product_name,category,price,quantity,order_date,customer_city
+1459,Keyboard,Electronics,449.0,2.0,2024-08-01,Mansoura
+1236,Phone Case,Electronics,125.0,2.0,2024-12-16,Giza
+1056,Phone Case,Electronics,142.0,4.0,2024-11-11,Aswan
+1285,Blender,Home,894.0,1.0,2024-06-03,Cairo
+1004,Laptop,Electronics,15025.0,1.0,2024-10-09,Giza
+1091,Sneakers,Clothing,935.0,5.0,2024-07-31,Sharqia
+1264,Keyboard,Electronics,483.0,1.0,2024-04-24,Cairo
+1071,Laptop,Electronics,14991.0,3.0,2024-01-21,Sharqia
+1465,Mouse,Electronics,279.0,2.0,2024-04-23,Sharqia
+1110,Blender,Home,934.0,5.0,2024-01-15,Aswan
+1190,Desk Lamp,Home,324.0,4.0,2024-01-06,Cairo
+1051,Keyboard,Electronics,488.0,4.0,2024-10-01,Cairo
+1146,T-Shirt,Clothing,237.0,3.0,2024-09-12,Cairo
+1486,Headphones,Electronics,783.0,5.0,2024-06-06,Mansoura
+1441,Sneakers,Clothing,975.0,3.0,2024-11-07,Aswan
+1246,Keyboard,Electronics,484.0,3.0,2024-06-24,Mansoura
+1343,Chair,Home,1493.0,2.0,2024-04-10,Sharqia
+1460,Notebook,Books,39.0,5.0,2024-10-04,Alexandria
+1338,Laptop,Electronics,15000.0,4.0,2024-05-22,Alexandria
+1052,T-Shirt,Clothing,208.0,1.0,2024-05-02,Cairo
+1473,Mouse,Electronics,248.0,4.0,2024-02-04,Sharqia
+1194,Keyboard,Electronics,468.0,5.0,2024-11-16,Mansoura
+1306,Keyboard,Electronics,486.0,4.0,2024-02-03,Mansoura
+1352,Keyboard,Electronics,495.0,3.0,2024-09-06,Giza
+1268,Novel Book,Books,160.0,2.0,2024-12-24,Mansoura
+1066,Notebook,Books,48.0,4.0,2024-08-11,Mansoura
+1478,Blender,Home,918.0,1.0,2024-03-03,Giza
+1155,Novel Book,Books,137.0,3.0,2024-05-25,Sharqia
+1461,Phone Case,Electronics,97.0,5.0,2024-10-16,Alexandria
+1143,Blender,Home,904.0,1.0,2024-07-23,Sharqia
+1317,Sneakers,Clothing,975.0,5.0,2024-10-13,Sharqia
+1408,Mouse,Electronics,283.0,5.0,2024-10-17,Sharqia
+1396,T-Shirt,Clothing,215.0,4.0,2024-02-24,Giza
+1024,Laptop,Electronics,15045.0,5.0,2024-10-23,Mansoura
+1217,Notebook,Books,50.7,4.0,2024-09-23,Alexandria
+1192,Notebook,Books,22.0,5.0,2024-01-23,Cairo
+1214,Blender,Home,937.0,4.0,2024-06-05,Cairo
+1398,Jeans,Clothing,641.0,4.0,2024-12-05,Giza
+1014,Laptop,Electronics,15010.0,1.0,2024-06-03,Mansoura
+1116,Novel Book,Books,175.0,1.0,2024-07-08,Sharqia
+1189,Headphones,Electronics,832.0,4.0,2024-02-11,Giza
+1098,Jacket,Clothing,1210.0,3.0,2024-07-04,Giza
+1033,Notebook,Books,39.0,2.0,2024-06-19,Cairo
+1090,Phone Case,Electronics,116.0,3.0,2024-11-17,Aswan
+1404,Novel Book,Books,174.0,2.0,2024-05-01,Sharqia
+1480,Jeans,Clothing,620.0,5.0,2024-09-09,Mansoura
+1229,Novel Book,Books,191.0,4.0,2024-06-24,Cairo
+1383,Notebook,Books,85.0,3.0,2024-08-03,Giza
+1083,Laptop,Electronics,15040.0,5.0,2024-11-06,Aswan
+1169,Mouse,Electronics,297.0,4.0,2024-07-04,Aswan
+1281,Headphones,Electronics,848.0,1.0,2024-03-29,Giza
+1353,Laptop,Electronics,15012.0,4.0,2024-10-28,Aswan
+1375,Jacket,Clothing,1200.0,2.0,2024-04-28,Alexandria
+1294,Chair,Home,1550.0,3.0,2024-08-10,Giza
+1497,Mouse,Electronics,272.0,4.0,2024-03-28,Giza
+1160,Mouse,Electronics,277.0,2.0,2024-05-28,Cairo
+1376,Headphones,Electronics,827.0,5.0,2024-01-21,Giza
+1320,Novel Book,Books,168.0,2.0,2024-03-14,Mansoura
+1454,Notebook,Books,38.0,4.0,2024-05-25,Alexandria
+1409,Jeans,Clothing,592.0,3.0,2024-07-03,Sharqia
+1418,Blender,Home,891.0,3.0,2024-05-26,Alexandria
+1475,Notebook,Books,80.0,5.0,2024-01-26,Mansoura
+1329,Blender,Home,893.0,3.0,2024-03-23,Giza
+1469,Keyboard,Electronics,467.0,3.0,2024-08-25,Cairo
+1041,Desk Lamp,Home,290.0,5.0,2024-04-25,Aswan
+1337,Novel Book,Books,196.0,4.0,2024-03-17,Aswan
+1451,T-Shirt,Clothing,204.0,1.0,2024-03-15,Giza
+1121,Phone Case,Electronics,120.0,4.0,2024-02-07,Sharqia
+1271,Mouse,Electronics,243.0,4.0,2024-08-25,Giza
+1363,Desk Lamp,Home,317.76666666666665,1.0,2024-12-24,Aswan
+1485,Sneakers,Clothing,937.0,4.0,2024-02-03,Sharqia
+1290,Keyboard,Electronics,461.0,1.0,2024-07-30,Giza
+1233,Notebook,Books,69.0,3.0,2024-10-11,Aswan
+1203,Jacket,Clothing,1201.0,2.0,2024-09-25,Mansoura
+1057,Jacket,Clothing,1235.0,3.0,2024-08-25,Giza
+1249,Desk Lamp,Home,319.0,4.0,2024-03-08,Giza
+1448,Jacket,Clothing,1244.0,4.0,2024-07-10,Aswan
+1347,Headphones,Electronics,830.0,4.0,2024-12-25,Aswan
+1493,Chair,Home,1516.0,3.0,2024-08-29,Alexandria
+1405,Desk Lamp,Home,306.0,3.0,2024-08-29,Alexandria
+1222,Jeans,Clothing,615.0,1.0,2024-08-10,Alexandria
+1102,Headphones,Electronics,786.0,1.0,2024-08-19,Mansoura
+1388,Notebook,Books,50.7,2.0,2024-11-29,Alexandria
+1446,Laptop,Electronics,15028.0,3.0,2024-11-30,Cairo
+1309,Jacket,Clothing,1237.0,5.0,2024-12-18,Sharqia
+1323,Sneakers,Clothing,971.0,1.0,2024-06-08,Aswan
+1171,Novel Book,Books,156.0,4.0,2024-10-06,Mansoura
+1237,Jeans,Clothing,636.0,1.0,2024-05-27,Alexandria
+1061,T-Shirt,Clothing,238.0,1.0,2024-04-08,Aswan
+1453,Chair,Home,1494.0,3.0,2024-07-10,Mansoura
+1205,Novel Book,Books,188.0,5.0,2024-07-01,Mansoura
+1372,Sneakers,Clothing,998.0,1.0,2024-10-24,Aswan
+1165,Jeans,Clothing,627.0,3.0,2024-01-24,Mansoura
+1254,Desk Lamp,Home,290.0,5.0,2024-04-15,Aswan
+1415,Laptop,Electronics,15013.0,4.0,2024-03-08,Aswan
+1356,Blender,Home,918.0,3.0,2024-02-04,Alexandria
+1393,Notebook,Books,86.0,1.0,2024-04-13,Giza
+1163,Jacket,Clothing,1214.5757575757575,1.0,2024-01-24,Giza
+1284,Sneakers,Clothing,955.0,2.0,2024-10-27,Cairo
+1500,Novel Book,Books,160.0,5.0,2024-02-19,Sharqia
+1390,Novel Book,Books,191.0,3.0,2024-04-27,Aswan
+1156,Headphones,Electronics,805.0,2.0,2024-10-30,Aswan
+1175,Mouse,Electronics,243.0,2.0,2024-02-21,Alexandria
+1139,Novel Book,Books,176.0,5.0,2024-11-21,Giza
+1386,T-Shirt,Clothing,185.0,4.0,2024-08-05,Aswan
+1031,Laptop,Electronics,14989.0,2.0,2024-06-03,Alexandria
+1023,Headphones,Electronics,807.0,5.0,2024-09-28,Giza
+1395,Headphones,Electronics,831.0,3.0,2024-10-13,Cairo
+1119,Novel Book,Books,144.0,3.0,2024-02-22,Alexandria
+1354,Blender,Home,904.0,1.0,2024-08-07,Giza
+1133,Phone Case,Electronics,127.0,5.0,2024-09-19,Sharqia
+1032,Headphones,Electronics,826.0,1.0,2024-10-13,Cairo
+1402,Blender,Home,893.0,4.0,2024-07-09,Cairo
+1021,Laptop,Electronics,15049.0,2.0,2024-03-25,Giza
+1147,T-Shirt,Clothing,245.0,1.0,2024-02-04,Cairo
+1114,Laptop,Electronics,15016.0,5.0,2024-01-04,Mansoura
+1053,Jacket,Clothing,1194.0,3.0,2024-03-24,Aswan
+1001,Desk Lamp,Home,294.0,2.0,2024-10-29,Mansoura
+1360,Sneakers,Clothing,954.0,1.0,2024-04-17,Cairo
+1244,Jeans,Clothing,637.0,1.0,2024-09-06,Sharqia
+1494,Laptop,Electronics,15029.0,2.0,2024-11-11,Aswan
+1341,Desk Lamp,Home,338.0,1.0,2024-12-02,Mansoura
+1240,Phone Case,Electronics,91.0,2.0,2024-03-25,Aswan
+1003,Notebook,Books,50.7,2.0,2024-02-17,Sharqia
+1313,Laptop,Electronics,15045.0,3.0,2024-03-09,Aswan
+1059,Novel Book,Books,154.0,4.0,2024-08-17,Aswan
+1245,Notebook,Books,20.0,1.0,2024-09-30,Sharqia
+1466,Blender,Home,906.0,4.0,2024-06-08,Giza
+1259,Notebook,Books,28.0,2.0,2024-07-11,Giza
+1075,Keyboard,Electronics,496.0,4.0,2024-12-23,Sharqia
+1437,Notebook,Books,29.0,4.0,2024-03-07,Aswan
+1455,Blender,Home,914.0,1.0,2024-02-25,Aswan
+1335,Phone Case,Electronics,100.0,4.0,2024-09-11,Giza
+1081,T-Shirt,Clothing,240.0,4.0,2024-01-19,Alexandria
+1272,Phone Case,Electronics,95.0,3.0,2024-02-16,Sharqia
+1027,Novel Book,Books,163.0,1.0,2024-09-11,Mansoura
+1218,Desk Lamp,Home,328.0,3.0,2024-04-09,Giza
+1304,Sneakers,Clothing,966.7692307692307,4.0,2024-05-23,Sharqia
+1382,Sneakers,Clothing,966.0,5.0,2024-03-14,Giza
+1174,Laptop,Electronics,15016.0,4.0,2024-10-14,Mansoura
+1458,Desk Lamp,Home,318.0,5.0,2024-10-11,Giza
+1109,Notebook,Books,84.0,2.0,2024-10-20,Cairo
+1148,Blender,Home,926.0,1.0,2024-02-09,Sharqia
+1015,Novel Book,Books,151.0,4.0,2024-12-31,Aswan
+1115,Headphones,Electronics,807.0,3.0,2024-07-13,Alexandria
+1422,Phone Case,Electronics,88.0,4.0,2024-01-10,Alexandria
+1166,Mouse,Electronics,272.0,2.0,2024-03-24,Mansoura
+1060,Laptop,Electronics,15017.0,3.0,2024-10-08,Sharqia
+1334,Jeans,Clothing,638.0,4.0,2024-12-22,Cairo
+1099,Phone Case,Electronics,138.0,5.0,2024-04-15,Alexandria
+1042,Mouse,Electronics,233.0,5.0,2024-12-22,Aswan
+1293,T-Shirt,Clothing,241.0,2.0,2024-07-04,Sharqia
+1243,Chair,Home,1496.0,2.0,2024-11-17,Mansoura
+1257,Laptop,Electronics,15013.0,4.0,2024-12-25,Giza
+1080,T-Shirt,Clothing,250.0,3.0,2024-07-29,Giza
+1029,Chair,Home,1523.0,3.0,2024-11-20,Cairo
+1443,Novel Book,Books,147.0,3.0,2024-10-10,Aswan
+1151,Mouse,Electronics,286.0,3.0,2024-03-21,Sharqia
+1219,T-Shirt,Clothing,212.0,4.0,2024-07-21,Sharqia
+1279,Jeans,Clothing,625.0,3.0,2024-06-12,Alexandria
+1228,Jacket,Clothing,1193.0,1.0,2024-08-21,Sharqia
+1439,Laptop,Electronics,15009.0,5.0,2024-02-24,Mansoura
+1058,T-Shirt,Clothing,183.0,4.0,2024-11-10,Mansoura
+1180,Keyboard,Electronics,444.0,3.0,2024-12-11,Sharqia
+1063,Headphones,Electronics,781.0,1.0,2024-08-09,Alexandria
+1417,Chair,Home,1549.0,5.0,2024-10-03,Sharqia
+1112,Laptop,Electronics,15047.0,3.0,2024-01-27,Mansoura
+1085,Chair,Home,1517.2307692307693,1.0,2024-10-16,Mansoura
+1481,Sneakers,Clothing,959.0,1.0,2024-11-11,Aswan
+1425,Headphones,Electronics,830.0,2.0,2024-12-31,Cairo
+1427,Sneakers,Clothing,971.0,5.0,2024-01-27,Alexandria
+1241,Blender,Home,906.0,5.0,2024-05-29,Sharqia
+1391,Blender,Home,900.0,3.0,2024-07-18,Cairo
+1130,Mouse,Electronics,253.0,2.0,2024-08-15,Aswan
+1499,Jeans,Clothing,632.0,2.0,2024-08-10,Aswan
+1097,Notebook,Books,39.0,4.0,2024-04-21,Aswan
+1260,Headphones,Electronics,802.0,1.0,2024-03-26,Aswan
+1178,Sneakers,Clothing,934.0,4.0,2024-01-05,Sharqia
+1472,Novel Book,Books,179.0,5.0,2024-10-16,Alexandria
+1142,Headphones,Electronics,805.0,1.0,2024-09-05,Mansoura
+1498,Blender,Home,924.0,1.0,2024-03-06,Mansoura
+1223,Chair,Home,1539.0,3.0,2024-09-12,Giza
+1104,Jacket,Clothing,1236.0,5.0,2024-07-14,Mansoura
+1311,Desk Lamp,Home,332.0,1.0,2024-05-09,Cairo
+1188,Headphones,Electronics,780.0,1.0,2024-08-29,Cairo
+1265,Jeans,Clothing,588.0,3.0,2024-10-15,Alexandria
+1278,Jeans,Clothing,650.0,4.0,2024-11-18,Mansoura
+1221,Notebook,Books,45.0,4.0,2024-05-04,Giza
+1082,Novel Book,Books,172.0,4.0,2024-12-01,Alexandria
+1362,Laptop,Electronics,14991.0,3.0,2024-07-17,Sharqia
+1348,Chair,Home,1550.0,5.0,2024-11-28,Alexandria
+1378,Novel Book,Books,162.0,5.0,2024-01-04,Giza
+1468,Jacket,Clothing,1214.5757575757575,2.0,2024-09-21,Mansoura
+1295,Mouse,Electronics,236.0,3.0,2024-04-15,Cairo
+1492,Mouse,Electronics,261.625,5.0,2024-05-18,Mansoura
+1322,Jacket,Clothing,1191.0,4.0,2024-10-07,Cairo
+1054,Laptop,Electronics,14983.0,4.0,2024-02-22,Aswan
+1365,Jacket,Clothing,1200.0,4.0,2024-06-01,Aswan
+1172,Desk Lamp,Home,313.0,2.0,2024-12-26,Sharqia
+1201,Sneakers,Clothing,956.0,5.0,2024-05-31,Mansoura
+1430,Desk Lamp,Home,299.0,2.0,2024-08-12,Aswan
+1140,T-Shirt,Clothing,212.0,1.0,2024-09-03,Mansoura
+1296,Desk Lamp,Home,317.0,1.0,2024-02-16,Aswan
+1067,Blender,Home,906.0,1.0,2024-08-18,Cairo
+1452,Laptop,Electronics,15009.0,1.0,2024-01-08,Alexandria
+1358,Novel Book,Books,131.0,2.0,2024-07-14,Cairo
+1301,T-Shirt,Clothing,188.0,5.0,2024-02-27,Cairo
+1319,Jacket,Clothing,1195.0,5.0,2024-02-03,Alexandria
+1213,Laptop,Electronics,14992.0,3.0,2024-11-20,Sharqia
+1238,Blender,Home,938.0,4.0,2024-04-10,Mansoura
+1331,Blender,Home,945.0,3.0,2024-01-26,Sharqia
+1100,Phone Case,Electronics,150.0,2.0,2024-03-15,Cairo
+1307,Chair,Home,1544.0,3.0,2024-07-05,Alexandria
+1149,Novel Book,Books,176.0,4.0,2024-10-14,Mansoura
+1016,Jeans,Clothing,627.0,1.0,2024-10-28,Mansoura
+1164,Laptop,Electronics,15004.0,4.0,2024-06-03,Mansoura
+1314,T-Shirt,Clothing,215.0,3.0,2024-09-21,Alexandria
+1047,Chair,Home,1507.0,5.0,2024-12-22,Giza
+1087,Jacket,Clothing,1212.0,4.0,2024-10-27,Giza
+1038,Laptop,Electronics,15022.0,1.0,2024-07-25,Giza
+1456,Headphones,Electronics,829.0,1.0,2024-11-04,Cairo
+1496,Laptop,Electronics,15038.0,4.0,2024-05-07,Mansoura
+1413,Headphones,Electronics,836.0,5.0,2024-04-30,Cairo
+1207,Keyboard,Electronics,454.0,3.0,2024-10-16,Giza
+1423,Laptop,Electronics,15048.0,3.0,2024-03-18,Alexandria
+1250,Novel Book,Books,186.0,1.0,2024-07-15,Cairo
+1173,Chair,Home,1542.0,3.0,2024-03-15,Giza
+1074,Laptop,Electronics,15020.0,4.0,2024-07-30,Mansoura
+1371,Mouse,Electronics,272.0,3.0,2024-05-23,Aswan
+1105,Jacket,Clothing,1244.0,1.0,2024-08-08,Aswan
+1262,Jacket,Clothing,1238.0,5.0,2024-04-26,Mansoura
+1436,Keyboard,Electronics,442.0,4.0,2024-07-06,Sharqia
+1234,Desk Lamp,Home,297.0,1.0,2024-11-03,Giza
+1017,Laptop,Electronics,14989.0,1.0,2024-08-12,Alexandria
+1305,Phone Case,Electronics,92.0,3.0,2024-01-08,Sharqia
+1092,Keyboard,Electronics,446.0,3.0,2024-05-31,Sharqia
+1089,Notebook,Books,57.0,4.0,2024-06-11,Aswan
+1457,Novel Book,Books,132.0,3.0,2024-06-29,Sharqia
+1141,T-Shirt,Clothing,249.0,4.0,2024-08-22,Alexandria
+1195,Novel Book,Books,193.0,4.0,2024-07-11,Alexandria
+1206,Novel Book,Books,165.0,5.0,2024-02-19,Alexandria
+1103,Notebook,Books,25.0,5.0,2024-06-08,Giza
+1239,Blender,Home,936.0,1.0,2024-05-14,Cairo
+1462,T-Shirt,Clothing,188.0,1.0,2024-07-30,Cairo
+1247,Laptop,Electronics,14992.0,1.0,2024-04-13,Cairo
+1158,Notebook,Books,23.0,3.0,2024-01-06,Aswan
+1134,Phone Case,Electronics,135.0,4.0,2024-07-10,Giza
+1434,Chair,Home,1488.0,4.0,2024-05-24,Alexandria
+1327,Desk Lamp,Home,282.0,4.0,2024-12-21,Alexandria
+1019,Desk Lamp,Home,335.0,1.0,2024-06-22,Giza
+1035,Phone Case,Electronics,109.0,4.0,2024-11-24,Sharqia
+1381,Mouse,Electronics,250.0,5.0,2024-02-11,Mansoura
+1377,Laptop,Electronics,15046.0,3.0,2024-10-27,Giza
+1470,Laptop,Electronics,15044.0,5.0,2024-10-29,Alexandria
+1269,Jacket,Clothing,1190.0,4.0,2024-05-29,Alexandria
+1182,Headphones,Electronics,829.0,3.0,2024-12-20,Aswan
+1185,Blender,Home,911.0,1.0,2024-02-01,Mansoura
+1208,Chair,Home,1508.0,1.0,2024-07-13,Cairo
+1095,Notebook,Books,61.0,1.0,2024-02-29,Aswan
+1406,T-Shirt,Clothing,203.0,3.0,2024-10-21,Mansoura
+1328,Headphones,Electronics,833.0,3.0,2024-05-24,Cairo
+1123,Jacket,Clothing,1204.0,2.0,2024-02-13,Sharqia
+1079,Phone Case,Electronics,80.0,5.0,2024-09-04,Giza
+1062,Chair,Home,1541.0,5.0,2024-07-03,Sharqia
+1126,T-Shirt,Clothing,190.0,3.0,2024-12-28,Alexandria
+1345,Desk Lamp,Home,344.0,5.0,2024-09-17,Mansoura
+1464,Notebook,Books,50.7,1.0,2024-12-30,Mansoura
+1302,Mouse,Electronics,248.0,1.0,2024-06-25,Sharqia
+1450,Novel Book,Books,197.0,4.0,2024-08-04,Aswan
+1025,Notebook,Books,30.0,5.0,2024-05-15,Sharqia
+1385,Laptop,Electronics,15041.0,5.0,2024-09-24,Aswan
+1127,Headphones,Electronics,828.0,2.0,2024-11-26,Aswan
+1447,Desk Lamp,Home,328.0,3.0,2024-01-26,Alexandria
+1312,Chair,Home,1515.0,3.0,2024-10-26,Mansoura
+1179,Notebook,Books,33.0,4.0,2024-08-27,Alexandria
+1477,Mouse,Electronics,250.0,5.0,2024-01-19,Aswan
+1410,Novel Book,Books,162.0,3.0,2024-05-25,Mansoura
+1224,Desk Lamp,Home,318.0,4.0,2024-07-24,Giza
+1387,Headphones,Electronics,841.0,1.0,2024-12-29,Alexandria
+1094,Laptop,Electronics,15013.0,3.0,2024-08-29,Cairo
+1070,Jacket,Clothing,1218.0,5.0,2024-06-14,Giza
+1037,Jeans,Clothing,645.0,2.0,2024-05-07,Mansoura
+1297,Mouse,Electronics,277.0,4.0,2024-02-01,Sharqia
+1161,Phone Case,Electronics,133.0,2.0,2024-12-09,Alexandria
+1012,Laptop,Electronics,15013.0,5.0,2024-03-19,Aswan
+1145,Notebook,Books,43.0,1.0,2024-03-26,Aswan
+1389,Headphones,Electronics,848.0,3.0,2024-04-01,Mansoura
+1128,Novel Book,Books,176.0,2.0,2024-02-09,Alexandria
+1359,Jeans,Clothing,612.0,5.0,2024-01-23,Giza
+1303,Headphones,Electronics,829.0,4.0,2024-01-20,Mansoura
+1010,Laptop,Electronics,14986.0,2.0,2024-08-27,Giza
+1411,T-Shirt,Clothing,245.0,1.0,2024-11-23,Alexandria
+1177,Blender,Home,916.0,1.0,2024-08-01,Cairo
+1232,Notebook,Books,33.0,3.0,2024-11-23,Giza
+1211,Mouse,Electronics,270.0,2.0,2024-03-24,Cairo
+1129,Phone Case,Electronics,92.0,5.0,2024-07-11,Alexandria
+1144,Sneakers,Clothing,979.0,4.0,2024-10-02,Cairo
+1242,Notebook,Books,54.0,1.0,2024-12-01,Cairo
+1008,Jeans,Clothing,614.0,5.0,2024-08-22,Giza
+1299,Novel Book,Books,190.0,3.0,2024-02-03,Mansoura
+1255,Chair,Home,1530.0,2.0,2024-09-27,Mansoura
+1407,Phone Case,Electronics,92.0,5.0,2024-08-30,Aswan
+1369,Mouse,Electronics,260.0,2.0,2024-10-26,Sharqia
+1009,Headphones,Electronics,797.0,3.0,2024-11-03,Sharqia
+1157,Mouse,Electronics,273.0,1.0,2024-04-17,Sharqia
+1028,Desk Lamp,Home,350.0,2.0,2024-05-24,Alexandria
+1267,Sneakers,Clothing,982.0,4.0,2024-02-23,Aswan
+1315,Sneakers,Clothing,937.0,5.0,2024-05-31,Cairo
+1065,Jacket,Clothing,1189.0,2.0,2024-12-10,Alexandria
+1256,T-Shirt,Clothing,220.0,5.0,2024-09-01,Giza
+1351,Mouse,Electronics,237.0,5.0,2024-11-27,Aswan
+1154,Mouse,Electronics,270.0,5.0,2024-07-03,Aswan
+1049,Jacket,Clothing,1208.0,4.0,2024-06-03,Alexandria
+1209,Novel Book,Books,166.21428571428572,2.0,2024-02-18,Sharqia
+1288,Notebook,Books,60.0,2.0,2024-02-09,Sharqia
+1270,Phone Case,Electronics,120.0,3.0,2024-10-26,Alexandria
+1266,Chair,Home,1511.0,4.0,2024-03-18,Mansoura
+1361,Phone Case,Electronics,134.0,4.0,2024-08-23,Alexandria
+1368,Phone Case,Electronics,150.0,3.0,2024-06-18,Mansoura
+1096,Laptop,Electronics,14984.0,1.0,2024-12-22,Sharqia
+1043,Jacket,Clothing,1231.0,1.0,2024-03-31,Giza
+1479,T-Shirt,Clothing,247.0,2.0,2024-09-04,Aswan
+1117,Chair,Home,1533.0,3.0,2024-02-15,Aswan
+1046,Headphones,Electronics,836.0,3.0,2024-07-15,Alexandria
+1162,Jacket,Clothing,1219.0,4.0,2024-01-26,Sharqia
+1424,Jacket,Clothing,1207.0,4.0,2024-03-15,Sharqia
+1118,Phone Case,Electronics,93.0,5.0,2024-03-27,Alexandria
+1289,T-Shirt,Clothing,220.0,1.0,2024-01-06,Sharqia
+1078,Jeans,Clothing,604.0,2.0,2024-09-16,Giza
+1431,Laptop,Electronics,15028.0,1.0,2024-04-07,Aswan
+1064,Phone Case,Electronics,81.0,4.0,2024-03-02,Giza
+1339,Novel Book,Books,158.0,2.0,2024-08-16,Cairo
+1432,Novel Book,Books,174.0,5.0,2024-05-31,Alexandria
+1428,Laptop,Electronics,15010.0,2.0,2024-01-22,Alexandria
+1231,Mouse,Electronics,285.0,2.0,2024-05-22,Alexandria
+1298,Blender,Home,892.0,5.0,2024-09-24,Cairo
+1187,Blender,Home,887.0,4.0,2024-12-01,Sharqia
+1421,Jeans,Clothing,610.0,5.0,2024-07-30,Aswan
+1200,Blender,Home,916.0,3.0,2024-08-28,Giza
+1379,Jacket,Clothing,1201.0,3.0,2024-12-04,Aswan
+1122,Jacket,Clothing,1237.0,3.0,2024-08-24,Mansoura
+1476,Mouse,Electronics,261.625,1.0,2024-02-25,Cairo
+1308,Jacket,Clothing,1186.0,3.0,2024-05-03,Cairo
+1364,T-Shirt,Clothing,244.0,3.0,2024-04-12,Giza
+1159,Laptop,Electronics,14987.0,4.0,2024-06-25,Aswan
+1086,Mouse,Electronics,252.0,5.0,2024-11-22,Alexandria
+1226,Mouse,Electronics,235.0,4.0,2024-02-20,Cairo
+1263,Laptop,Electronics,14981.0,4.0,2024-04-24,Cairo
+1332,Phone Case,Electronics,102.0,3.0,2024-01-05,Cairo
+1442,Notebook,Books,89.0,3.0,2024-05-25,Cairo
+1077,Jacket,Clothing,1195.0,3.0,2024-08-21,Giza
+1489,Chair,Home,1547.0,1.0,2024-01-19,Alexandria
+1467,Blender,Home,885.0,3.0,2024-09-23,Mansoura
+1088,Desk Lamp,Home,334.0,3.0,2024-10-19,Alexandria
+1346,Chair,Home,1502.0,4.0,2024-11-07,Giza
+1183,Laptop,Electronics,14995.0,5.0,2024-11-23,Aswan
+1106,Sneakers,Clothing,959.0,4.0,2024-07-10,Aswan
+1440,Desk Lamp,Home,338.0,1.0,2024-03-21,Sharqia
+1050,Sneakers,Clothing,980.0,1.0,2024-07-13,Cairo
+1419,Novel Book,Books,131.0,4.0,2024-01-04,Mansoura
+1006,Jacket,Clothing,1226.0,3.0,2024-09-30,Aswan
+1018,Keyboard,Electronics,499.0,5.0,2024-02-18,Giza
+1235,Jeans,Clothing,603.0,2.0,2024-11-13,Sharqia
+1444,Laptop,Electronics,14984.0,3.0,2024-10-19,Sharqia
+1373,Blender,Home,907.0,5.0,2024-07-19,Alexandria
+1438,Phone Case,Electronics,127.0,5.0,2024-04-20,Sharqia
+1107,Desk Lamp,Home,340.0,1.0,2024-01-31,Alexandria
+1135,Jeans,Clothing,622.1,1.0,2024-05-26,Alexandria
+1227,Keyboard,Electronics,495.0,5.0,2024-06-25,Aswan
+1215,Laptop,Electronics,15014.0,2.0,2024-08-15,Cairo
+1191,Desk Lamp,Home,349.0,2.0,2024-01-17,Aswan
+1487,Chair,Home,1484.0,2.0,2024-03-30,Mansoura
+1321,Phone Case,Electronics,103.0,2.0,2024-10-22,Alexandria
+1283,Phone Case,Electronics,143.0,1.0,2024-01-01,Mansoura
+1030,Phone Case,Electronics,115.0,2.0,2024-10-14,Mansoura
+1170,Jacket,Clothing,1220.0,2.0,2024-12-27,Aswan
+1181,Mouse,Electronics,281.0,1.0,2024-07-05,Giza
+1101,Novel Book,Books,162.0,1.0,2024-01-09,Mansoura
+1198,Jeans,Clothing,585.0,5.0,2024-01-08,Sharqia
+1210,Keyboard,Electronics,457.0,5.0,2024-10-15,Sharqia
+1435,Jeans,Clothing,621.0,1.0,2024-02-24,Cairo
+1199,Sneakers,Clothing,954.0,4.0,2024-10-09,Giza
+1374,Sneakers,Clothing,967.0,1.0,2024-09-20,Mansoura
+1167,Notebook,Books,58.0,5.0,2024-06-18,Cairo
+1426,Jeans,Clothing,636.0,2.0,2024-07-18,Alexandria
+1137,Laptop,Electronics,15016.0,2.0,2024-01-11,Cairo
+1286,Mouse,Electronics,250.0,4.0,2024-04-24,Aswan
+1336,Phone Case,Electronics,96.0,4.0,2024-12-08,Cairo
+1397,Novel Book,Books,167.0,5.0,2024-12-21,Mansoura
+1414,Chair,Home,1490.0,1.0,2024-09-25,Cairo
+1132,Blender,Home,928.0,2.0,2024-11-24,Sharqia
+1040,Headphones,Electronics,816.0,5.0,2024-08-30,Alexandria
+1216,Blender,Home,914.0,4.0,2024-06-30,Cairo
+1044,Laptop,Electronics,15011.0,2.0,2024-08-14,Mansoura
+1055,Phone Case,Electronics,95.0,1.0,2024-07-01,Mansoura
+1300,Mouse,Electronics,251.0,2.0,2024-03-16,Alexandria
+1068,Headphones,Electronics,784.0,4.0,2024-05-08,Aswan
+1036,Desk Lamp,Home,317.76666666666665,3.0,2024-06-25,Cairo
+1316,Sneakers,Clothing,983.0,5.0,2024-12-17,Aswan
+1400,Laptop,Electronics,15031.0,1.0,2024-05-17,Alexandria
+1310,Headphones,Electronics,783.0,5.0,2024-04-15,Alexandria
+1277,T-Shirt,Clothing,207.0,3.0,2024-05-31,Alexandria
+1125,Desk Lamp,Home,286.0,1.0,2024-12-02,Sharqia
+1111,Headphones,Electronics,819.0,2.0,2024-11-20,Alexandria
+1324,Laptop,Electronics,15029.0,1.0,2024-08-10,Aswan
+1333,Desk Lamp,Home,301.0,5.0,2024-02-28,Sharqia
+1394,Keyboard,Electronics,434.0,2.0,2024-03-21,Aswan
+1483,Blender,Home,880.0,4.0,2024-06-18,Alexandria
+1108,Desk Lamp,Home,295.0,4.0,2024-06-29,Mansoura
+1490,Jeans,Clothing,646.0,1.0,2024-02-22,Giza
+1013,Blender,Home,900.0,5.0,2024-06-06,Cairo
+1273,T-Shirt,Clothing,230.0,3.0,2024-10-08,Giza
+1048,Phone Case,Electronics,128.0,3.0,2024-10-06,Giza
+1204,Phone Case,Electronics,89.0,1.0,2024-01-05,Aswan
+1471,Sneakers,Clothing,988.0,2.0,2024-04-07,Giza
+1120,Headphones,Electronics,805.0,1.0,2024-12-14,Mansoura
+1022,Laptop,Electronics,15029.0,4.0,2024-03-20,Mansoura
+1403,Jacket,Clothing,1215.0,5.0,2024-01-09,Cairo
+1084,Phone Case,Electronics,149.0,3.0,2024-08-15,Cairo
+1131,Blender,Home,937.0,4.0,2024-08-24,Mansoura
+1491,Laptop,Electronics,15019.0,2.0,2024-03-01,Giza
+1384,Laptop,Electronics,15005.0,4.0,2024-09-29,Mansoura
+1330,Novel Book,Books,193.0,4.0,2024-03-17,Cairo
+1230,Desk Lamp,Home,301.0,5.0,2024-07-26,Giza
+1202,Keyboard,Electronics,472.0,2.0,2024-11-24,Sharqia
+1287,Jeans,Clothing,619.0,2.0,2024-01-17,Giza
+1124,Laptop,Electronics,15011.0,5.0,2024-07-28,Sharqia
+1034,Blender,Home,911.0,3.0,2024-06-28,Alexandria
+1276,Laptop,Electronics,14985.0,5.0,2024-08-06,Giza
+1005,Phone Case,Electronics,126.0,1.0,2024-07-13,Alexandria
+1412,Jeans,Clothing,631.0,2.0,2024-05-11,Aswan
+1020,Keyboard,Electronics,454.0,4.0,2024-08-10,Cairo
+1220,Phone Case,Electronics,128.0,3.0,2024-06-02,Mansoura
+1380,Jeans,Clothing,622.0,4.0,2024-04-05,Giza
+1420,Keyboard,Electronics,482.0,2.0,2024-05-14,Giza
+1357,Jeans,Clothing,649.0,2.0,2024-12-11,Sharqia
+1150,Headphones,Electronics,813.0,5.0,2024-07-02,Cairo
+1225,Novel Book,Books,134.0,5.0,2024-12-06,Alexandria
+1248,Sneakers,Clothing,968.0,3.0,2024-01-27,Aswan
+1488,T-Shirt,Clothing,184.0,4.0,2024-06-23,Alexandria
+1152,Blender,Home,926.0,2.0,2024-10-20,Sharqia
+1318,Desk Lamp,Home,322.0,2.0,2024-05-13,Sharqia
+1292,Blender,Home,884.0,1.0,2024-07-10,Aswan
+1011,Novel Book,Books,131.0,5.0,2024-03-21,Sharqia
+1280,Laptop,Electronics,15015.0,5.0,2024-05-06,Alexandria
+1072,Jacket,Clothing,1246.0,2.0,2024-06-27,Cairo
+1253,Phone Case,Electronics,107.0,1.0,2024-05-06,Sharqia
+1093,Blender,Home,894.0,2.0,2024-02-16,Mansoura
+1429,Chair,Home,1499.0,2.0,2024-01-31,Aswan
+1350,Sneakers,Clothing,984.0,1.0,2024-05-26,Sharqia
+1416,Laptop,Electronics,14984.0,3.0,2024-08-15,Sharqia
+1401,Chair,Home,1504.0,2.0,2024-07-01,Alexandria
+1193,Jacket,Clothing,1209.0,1.0,2024-10-22,Aswan
+1258,Laptop,Electronics,15048.0,1.0,2024-06-16,Alexandria
+1340,Laptop,Electronics,15014.616666666667,4.0,2024-09-17,Cairo
+1073,T-Shirt,Clothing,221.0,3.0,2024-01-19,Giza
+1196,Blender,Home,948.0,3.0,2024-08-01,Cairo
+1484,Sneakers,Clothing,991.0,2.0,2024-08-24,Mansoura
+1344,Laptop,Electronics,15030.0,2.0,2024-08-18,Aswan
+1138,Desk Lamp,Home,345.0,3.0,2024-06-12,Giza
+1495,Headphones,Electronics,822.0,5.0,2024-02-17,Mansoura
+1261,Mouse,Electronics,264.0,1.0,2024-10-22,Sharqia
+1039,Novel Book,Books,146.0,4.0,2024-07-10,Sharqia
+1463,Headphones,Electronics,836.0,3.0,2024-11-06,Cairo
+1291,Sneakers,Clothing,978.0,4.0,2024-08-19,Alexandria
+1449,Headphones,Electronics,790.0,2.0,2024-10-19,Giza
+1252,Laptop,Electronics,15047.0,2.0,2024-11-11,Alexandria
+1113,Mouse,Electronics,236.0,4.0,2024-06-25,Mansoura
+1184,T-Shirt,Clothing,208.0,2.0,2024-10-02,Aswan
+1153,Jacket,Clothing,1250.0,1.0,2024-07-28,Mansoura
+1326,Laptop,Electronics,15026.0,4.0,2024-04-12,Cairo
+1045,Phone Case,Electronics,150.0,4.0,2024-09-05,Sharqia
+1445,Notebook,Books,47.0,4.0,2024-10-31,Mansoura
+1007,Mouse,Electronics,289.0,5.0,2024-01-17,Cairo
+1251,Chair,Home,1493.0,3.0,2024-12-12,Alexandria
+1076,Laptop,Electronics,14983.0,2.0,2024-04-25,Giza
+1392,Blender,Home,891.0,5.0,2024-07-15,Cairo
+1433,Novel Book,Books,176.0,5.0,2024-05-02,Sharqia
+1069,Novel Book,Books,158.0,2.0,2024-12-08,Aswan
+1168,Jeans,Clothing,619.0,1.0,2024-01-27,Mansoura
+1367,Keyboard,Electronics,482.0,2.0,2024-02-04,Alexandria
+1399,Jeans,Clothing,608.0,3.0,2024-05-07,Aswan
+1186,Notebook,Books,88.0,5.0,2024-09-18,Giza
+1349,Novel Book,Books,199.0,1.0,2024-12-11,Aswan
+1212,Notebook,Books,69.0,4.0,2024-09-13,Aswan
+1197,Jeans,Clothing,611.0,1.0,2024-01-27,Aswan
+1176,T-Shirt,Clothing,240.0,1.0,2024-09-01,Aswan
